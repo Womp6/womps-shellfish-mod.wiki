@@ -39,3 +39,47 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Have no drops -> use buckets for transportation
     * Have large and small variants that are naturally and randomly assigned
     * Can survive underwater indefinitely and on land only for extended periods of time
+
+
+## **Shellfish Traps:**
+
+This mod introduces a brand new fishing mechanic in order to fish for shellfish: trapping. The traps work as follows:
+* Each trap has a select durability and repair items, indicated by the bar in the GUI
+    * Per each output, the durability drops by 1
+    * When the trap durability reaches 0, the trap breaks and is not usable until repaired
+    * Each trap has dedicated repair items; right click on a trap with a repair item to repair it
+* Each trap is able to trap in select biomes for different shellfish
+    * For Vanilla Minecraft biomes, all shellfish traps can trap in: both rivers, all oceans, and both swamps
+    * Each trap produces different treasures depending on its current biome
+    * All traps produce the same shellfish at different frequencies, but these shellfish vary per biome
+* Inside of the trap:
+    * There are two halves to the trap: bait slot on the left, small inventory of 18 slots on the right
+    * To trap, a bait can be placed in the bait slot and the arrow on the GUI will indicate trapping progress
+        * These baits include: raw crayfish, raw lobster, raw crab, raw shrimp, raw sea snail, sea urchin, raw uni, raw clam, raw oyster, raw mussel, cod, salmon, pufferfish, tropical fish, rockweed, water lettuce, paddleweed, eelgrass, sea lettuce, kelp, seagrass, shellfish bait, dried shellfish bait
+    * The duration of trapping varies per trap
+    * Upon completion, one bait will be removed and trapping results will be added to the trap inventory
+    * The traps can output the following: raw crayfish, raw lobster, raw crab, raw shrimp, raw sea snail, treasure items, and junk items
+    * With regular shellfish bait in use: chances of trapping vegetarian shellfish (shrimp and sea snails) are raised
+    * With dried shellfish bait in use: chances of trapping carnivorous shellfish (crayfish, lobsters, and crabs) are raised
+* Outside of the trap:
+    * With a shellfish graphics mode option of default or fancy, the current bait slot item is displayed in the trap
+    * Traps can only trap if they are: on top of a solid non-hopper block, touching water sources on ≥3 sides, and have one trap opening accessible
+    * After all slots of a trap inventory are filled, the trap will stop trapping until emptied
+
+The types of traps include the following (Note: all junk and treasure chances are for without the specific shellfish bait items that this mod adds):
+* **Shellfish Trap:** &nbsp; ![Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/shellfish_trap_front.png)
+    * Crafted from 8 chains in an O pattern
+    * Max durability: 150
+    * Trap time: 45 seconds
+    * Chance of treasure: 5%
+    * Chance of junk: 30%
+    * Repair item: iron --> repairs 50 durability
+
+* **Reinforced Shellfish Trap:** &nbsp; ![](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/reinforced_trap_front.png)
+    * Crafted from a Shellfish Trap surrounded by 4 pearls
+    * Max durability: 300
+    * Trap time: 35 seconds
+    * Chance of treasure: 15%
+    * Chance of junk: 15%
+    * Repair item: iron --> repairs 50 durability, pearl --> repairs 100 durability
+    * 50% chance of trapping 2 shellfish rather than 1
