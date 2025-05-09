@@ -87,7 +87,7 @@ The types of traps include the following (Note: all junk and treasure chances ar
 
 ## **Miscellaneous Blocks:**
 
-* **Eggs:**
+* **Eggs:** &nbsp; ![Sea Snail Eggs](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/sea_snail_eggs_block.png)
     * Laid by shellfish after breeding (see the [entities](https://github.com/Womp6/womps-shellfish-mod/wiki/Entities) page for which)
     * They can only be placed on the ground underwater
     * Unless if they are a result of a player placing them, they carry over the parents' variants
@@ -95,16 +95,16 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * After a random time between 3 and 10 minutes, the eggs will automatically hatch into baby shellfish
     * If a player right clicks on an egg with an empty bucket, they can pick up the eggs as caviar
 
-* **Shells:**
+* **Shells:** &nbsp; ![Sea Snail Shell](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/sea_snail_shell.png)
     * Generate naturally on beaches
     * Are blocks representing the shells of sea snails, clams, oysters, and mussels
 
-* **Sand / Clay Blocks:**
+* **Sand / Clay Blocks:** &nbsp; ![Clam Sand](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_sand1.png) &nbsp; ![Clam Clay](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_clay.png)
     * These are sand and clay blocks that contain clams, oysters, or mussels
     * When broken, these blocks will produce regular drops, along with their inhabitant as an item
     * These blocks generate naturally in the biomes that their corresponding inhabitants can spawn in
 
-* **Dead Blocks:**
+* **Dead Blocks:** &nbsp; ![Dead Oyster Block](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/dead_oyster_block.png)
     * Are blocks representing a buildup of dead clams, oysters, and mussels in the ocean
     * Generate where their corresponding shellfish spawn naturally
     * Drop the shells of their corresponding shellfish
