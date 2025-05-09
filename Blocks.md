@@ -75,7 +75,7 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * Chance of junk: 30%
     * Repair item: iron --> repairs 50 durability
 
-* **Reinforced Shellfish Trap:** &nbsp; ![](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/reinforced_trap_front.png)
+* **Reinforced Shellfish Trap:** &nbsp; ![Reinforced Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/reinforced_trap_front.png)
     * Crafted from a Shellfish Trap surrounded by 4 pearls
     * Max durability: 300
     * Trap time: 35 seconds
@@ -83,3 +83,13 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * Chance of junk: 15%
     * Repair item: iron --> repairs 50 durability, pearl --> repairs 100 durability
     * 50% chance of trapping 2 shellfish rather than 1
+
+
+## **Eggs:**
+
+When shellfish breed and lay eggs (see the [entities](https://github.com/Womp6/womps-shellfish-mod/wiki/Entities) page for which), they will lay eggs blocks. These blocks work in the following way:
+* They can only be placed on the ground underwater
+* Unless if they are a result of a player placing them, they carry over the parents' variants
+* When placed, the eggs will begin hatching
+* After a random time between 3 and 10 minutes, the eggs will automatically hatch into baby shellfish
+* If a player right clicks on an egg with an empty bucket, they can pick up the eggs as caviar
