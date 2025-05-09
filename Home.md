@@ -13,3 +13,4 @@
     * [Blocks](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks)
         * [Plants](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#plants)
         * [Shellfish Traps](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#shellfish-traps)
+        * [Miscellaneous Blocks](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#miscellaneous-blocks)
