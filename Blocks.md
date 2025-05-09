@@ -32,7 +32,7 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Is fertilizable with bonemeal into a larger variant
     * Can be placed on almost any block underwater
 
-* **Moss Balls:** &nbsp; 
+* **Moss Balls:** &nbsp; ![Moss Balls](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.21.5/src/main/resources/assets/shellfish/textures/item/moss_ball_spawn_egg.png)
     * Added as entities rather than blocks to allow more mobility
     * Generate in: Rivers and Frozen Rivers
     * Can be picked up in buckets
