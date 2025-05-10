@@ -76,3 +76,5 @@ Below, you can find images of many of the features of this mod. <br>
 
 * All of the fancy food items:
 ![Fancy Food Items](https://github.com/user-attachments/assets/de49da7c-6702-41a1-b8b9-0212b1b3806d)
+
+[Back To Top](https://github.com/Womp6/womps-shellfish-mod/wiki/Gallery)
