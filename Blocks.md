@@ -1,7 +1,7 @@
 Womp's Shellfish Mod adds several different blocks to the Minecraft, of which span a whole variety.
 
 
-## **Plants:**
+## **Plants**
 
 The plants of this mod are aquatic-related plants and can be consumed by all shellfish that breed in this mod. They all as well generate in aquatic biomes to ensure that nearly every aquatic biome has some new plant worldgen. They are as follows:
 
@@ -41,7 +41,7 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Can survive underwater indefinitely and on land only for extended periods of time
 
 
-## **Shellfish Traps:**
+## **Shellfish Traps**
 
 This mod introduces a brand new fishing mechanic in order to fish for shellfish: trapping. The traps work as follows:
 * Each trap has a select durability and repair items, indicated by the bar in the GUI
@@ -85,7 +85,7 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * 50% chance of trapping 2 shellfish rather than 1
 
 
-## **Miscellaneous Blocks:**
+## **Miscellaneous Blocks**
 
 * **Eggs:** &nbsp; ![Sea Snail Eggs](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/sea_snail_eggs_block.png)
     * Laid by shellfish after breeding (see the [entities](https://github.com/Womp6/womps-shellfish-mod/wiki/Entities) page for which)
