@@ -5,3 +5,4 @@
         * [Shellfish Traps](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#shellfish-traps)
         * [Miscellaneous Blocks](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#miscellaneous-blocks)
     * [Util](https://github.com/Womp6/womps-shellfish-mod/wiki/Util)
+    * [Shellfish Trapper](https://github.com/Womp6/womps-shellfish-mod/wiki/Shellfish-Trapper)
