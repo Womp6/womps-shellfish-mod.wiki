@@ -6,6 +6,7 @@
         * [Miscellaneous Blocks](https://github.com/Womp6/womps-shellfish-mod/wiki/Blocks#miscellaneous-blocks)
     * [Compatibility](https://github.com/Womp6/womps-shellfish-mod/wiki/Compatibility)
     * [Entities](https://github.com/Womp6/womps-shellfish-mod/wiki/Entities)
+    * [Gallery](https://github.com/Womp6/womps-shellfish-mod/wiki/Gallery)
     * [Items](https://github.com/Womp6/womps-shellfish-mod/wiki/Items)
         * [Food Items](https://github.com/Womp6/womps-shellfish-mod/wiki/Items#food-items)
         * [Decorative Shellfish](https://github.com/Womp6/womps-shellfish-mod/wiki/Items#decorative-shellfish)
