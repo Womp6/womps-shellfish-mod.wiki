@@ -5,34 +5,34 @@ Womp's Shellfish Mod adds several different blocks to the Minecraft, of which sp
 
 The plants of this mod are aquatic-related plants and can be consumed by all shellfish that breed in this mod. They all as well generate in aquatic biomes to ensure that nearly every aquatic biome has some new plant worldgen. They are as follows:
 
-* **Rockweed:** &nbsp; ![Rockweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/rockweed.png)
+* ![Rockweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/rockweed.png) **Rockweed:**
     * Generates in: Oceans, Cold Oceans, and Frozen Oceans, both deep and not deep
     * Is fertilizable with bonemeal to make Tall Rockweed
     * Can be placed on almost any block underwater
 
-* **Water Lettuce:** &nbsp; ![Water Lettuce](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/water_lettuce.png)
+* ![Water Lettuce](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/water_lettuce.png) **Water Lettuce:**
     * Generates on the surface of water in: Swamps and the ponds of Plains, Forests, Birch Forests, Savanas, Jungles, and Dark Forests
     * Has an option for a 3D texture (enabled by default -> Shellfish Graphics Mode default or fancy)
     * Destroyed by boats
     * Able to be stepped on by entities
 
-* **Paddleweed:** &nbsp; ![Paddleweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/paddleweed.png)
+* ![Paddleweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/paddleweed.png) **Paddleweed:**
     * Generates in: Oceans, Warm Oceans, and Lukewarm Oceans
     * Can only be placed on mud or sand
 
-* **Eelgrass:** &nbsp; ![Eelgrass](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/eelgrass.png)
+* ![Eelgrass](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/eelgrass.png) **Eelgrass:**
     * Generates in: Oceans, Cold Oceans, Warm Oceans, and Lukewarm Oceans
     * Can only be placed on mud or sand
     * Is not fertilizable but has natural large and small variants
 
-* **Sea Lettuce:** &nbsp; ![Sea Lettuce](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/sea_lettuce.png)
+* ![Sea Lettuce](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/sea_lettuce.png) **Sea Lettuce:**
     * Generates in: All Oceans that are not deep
     * Has an option for a 3D texture (not enabled by default -> Shellfish Graphics Mod fancy only)
     * 3D model also has a subtle animation in addition to 2D model
     * Is fertilizable with bonemeal into a larger variant
     * Can be placed on almost any block underwater
 
-* **Moss Balls:** &nbsp; ![Moss Balls](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.21.5/src/main/resources/assets/shellfish/textures/item/moss_ball_spawn_egg.png)
+* ![Moss Balls](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.21.5/src/main/resources/assets/shellfish/textures/item/moss_ball_spawn_egg.png) **Moss Balls:**
     * Added as entities rather than blocks to allow more mobility
     * Generate in: Rivers and Frozen Rivers
     * Can be picked up in buckets
@@ -67,7 +67,7 @@ This mod introduces a brand new fishing mechanic in order to fish for shellfish:
     * After all slots of a trap inventory are filled, the trap will stop trapping until emptied
 
 The types of traps include the following (Note: all junk and treasure chances are for without the specific shellfish bait items that this mod adds):
-* **Shellfish Trap:** &nbsp; ![Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/shellfish_trap_front.png)
+* ![Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/shellfish_trap_front.png) **Shellfish Trap:**
     * Crafted from 8 chains in an O pattern
     * Max durability: 150
     * Trap time: 45 seconds
@@ -75,7 +75,7 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * Chance of junk: 30%
     * Repair item: iron --> repairs 50 durability
 
-* **Reinforced Shellfish Trap:** &nbsp; ![Reinforced Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/reinforced_trap_front.png)
+* ![Reinforced Shellfish Trap](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/reinforced_trap_front.png) **Reinforced Shellfish Trap:**
     * Crafted from a Shellfish Trap surrounded by 4 pearls
     * Max durability: 300
     * Trap time: 35 seconds
@@ -87,7 +87,7 @@ The types of traps include the following (Note: all junk and treasure chances ar
 
 ## **Miscellaneous Blocks**
 
-* **Eggs:** &nbsp; ![Sea Snail Eggs](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/sea_snail_eggs_block.png)
+* ![Sea Snail Eggs](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/sea_snail_eggs_block.png) **Eggs:**
     * Laid by shellfish after breeding (see the [entities](https://github.com/Womp6/womps-shellfish-mod/wiki/Entities) page for which)
     * They can only be placed on the ground underwater
     * Unless if they are a result of a player placing them, they carry over the parents' variants
@@ -95,16 +95,16 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * After a random time between 3 and 10 minutes, the eggs will automatically hatch into baby shellfish
     * If a player right clicks on an egg with an empty bucket, they can pick up the eggs as caviar
 
-* **Shells:** &nbsp; ![Sea Snail Shell](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/sea_snail_shell.png)
+* ![Sea Snail Shell](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/sea_snail_shell.png) **Shells:**
     * Generate naturally on beaches
     * Are blocks representing the shells of sea snails, clams, oysters, and mussels
 
-* **Sand / Clay Blocks:** &nbsp; ![Clam Sand](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_sand1.png) &nbsp; ![Clam Clay](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_clay.png)
+* ![Clam Sand](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_sand1.png) ![Clam Clay](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_clay.png) **Sand / Clay Blocks:**
     * These are sand and clay blocks that contain clams, oysters, or mussels
     * When broken, these blocks will produce regular drops, along with their inhabitant as an item
     * These blocks generate naturally in the biomes that their corresponding inhabitants can spawn in
 
-* **Dead Blocks:** &nbsp; ![Dead Oyster Block](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/dead_oyster_block.png)
+* ![Dead Oyster Block](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/dead_oyster_block.png) **Dead Blocks:**
     * Are blocks representing a buildup of dead clams, oysters, and mussels in the ocean
     * Generate where their corresponding shellfish spawn naturally
     * Drop the shells of their corresponding shellfish
