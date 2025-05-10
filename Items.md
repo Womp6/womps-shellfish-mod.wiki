@@ -1,7 +1,7 @@
 This mod adds a large variety of new items to Minecraft, along with a new item group to store all of these items. These items vary; some are food items, others are mere decorative ones. Below is a full description of these items.
 
 
-## **Food Items:**
+## **Food Items**
 
 This mod adds a gigantic variety of food items. In fact, there are at least 5 distinct ones for every single shellfish! They are all described below.
 
@@ -84,7 +84,7 @@ Notes:
    * As an item, can be eaten to provide 1 hunger and 0.1 saturation
 
 
-## **Decorative Shellfish:**
+## **Decorative Shellfish**
 
 This mod adds a variety of "decorative shellfish" or items that serve mostly no other purpose than decoration. Though, some do serve some purpose as described below. These decorative shellfish items are as follows:
 * There is one for every shellfish type
@@ -102,7 +102,7 @@ This mod adds a variety of "decorative shellfish" or items that serve mostly no 
     * Can be crafted into raw versions of each
 
 
-## **Spawn Eggs and Bucket Items:**
+## **Spawn Eggs and Bucket Items**
 
 As each shellfish along with Moss Balls can be picked up in a bucket, they each have a corresponding bucket item:
 * Can be obtained by right clicking on the entity with a water bucket
@@ -112,7 +112,7 @@ As each shellfish along with Moss Balls can be picked up in a bucket, they each 
 On top of that, each entity of this mod also has a corresponding spawn egg. These act the same as regular Minecraft spawn eggs.
 
 
-# **Miscellaneous Items:**
+## **Miscellaneous Items**
 
 Along with all of the previously mentioned items, there are also some more miscellaneous items:
 
