@@ -1,4 +1,4 @@
-Enjoy playing with other mods as well, but wish that they'd be more compatible? Lucky for you, upon request from a user and permission from the creators of Biomes O' Plenty, Womp's Shellfish Mod adds just that! <br> <br>
+Enjoy playing with other mods as well, but wish that they'd be more compatible? Lucky for you, upon request from a user and permission from the creators of [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty), Womp's Shellfish Mod adds just that! <br> <br>
 
 A description of this is as follows:
 
