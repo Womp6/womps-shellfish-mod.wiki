@@ -107,6 +107,7 @@ This mod adds a variety of "decorative shellfish" or items that serve mostly no 
 ![Crayfish Bucket](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/crayfish_bucket.png) As each shellfish along with Moss Balls can be picked up in a bucket, they each have a corresponding bucket item:
 * Can be obtained by right clicking on the entity with a water bucket
 * Stores variant, name data, etc.
+* Displays real life species represented by the variant
 * Can be replaced to respawn the living entity just as Minecraft fish buckets work
 
 On top of that, each entity of this mod also has a corresponding spawn egg. These act the same as regular Minecraft spawn eggs.
