@@ -1,4 +1,4 @@
-Enjoy playing with other mods as well, but wish that they'd be more compatible? Lucky for you, Womp's Shellfish Mod adds just that! It is compatible with both [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) and [TerraBlender](https://www.curseforge.com/minecraft/mc-mods/terrablender-fabric)! As well, neither of these mod's are required dependencies and instead optional! <br> <br>
+Enjoy playing with other mods as well, but wish that they'd be more compatible? Lucky for you, Womp's Shellfish Mod adds just that! It is compatible with both [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) and [TerraBlender](https://www.curseforge.com/minecraft/mc-mods/terrablender-fabric)! As well, neither of these mods are required dependencies and instead completely optional! <br> <br>
 
 A description of this is as follows:
 
