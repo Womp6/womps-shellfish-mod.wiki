@@ -3,7 +3,11 @@ Womp's Shellfish Mod adds several different blocks to the Minecraft, of which sp
 
 ## **Plants**
 
-The plants of this mod are aquatic-related plants and can be consumed by all shellfish that breed in this mod. They all as well generate in aquatic biomes to ensure that nearly every aquatic biome has some new plant worldgen. They are as follows:
+There are a total of 10 plants added in this mod, 6 of which are sea plants and 4 of which are land plants. They all generate naturally, are compostable in the composter, and are as follows:
+
+### **Sea Plants**
+
+The sea plants of this mod are aquatic-related plants and can be consumed by all shellfish that breed in this mod. They all as well generate in aquatic biomes to ensure that nearly every aquatic biome has some new plant worldgen. They are as follows:
 
 * ![Rockweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/rockweed.png) **Rockweed:**
     * Generates in: Oceans, Cold Oceans, and Frozen Oceans, both deep and not deep
@@ -11,7 +15,7 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Can be placed on almost any block underwater
 
 * ![Water Lettuce](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/water_lettuce.png) **Water Lettuce:**
-    * Generates on the surface of water in: Swamps and the ponds of Plains, Forests, Birch Forests, Savanas, Jungles, and Dark Forests
+    * Generates on the surface of water in: Swamps, Marshes, and the ponds of Plains, Forests, Birch Forests, Savanas, Jungles, and Dark Forests
     * Has an option for a 3D texture (enabled by default -> Shellfish Graphics Mode default or fancy)
     * Destroyed by boats
     * Able to be stepped on by entities
@@ -21,7 +25,7 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Can only be placed on mud or sand
 
 * ![Eelgrass](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/item/eelgrass.png) **Eelgrass:**
-    * Generates in: Oceans, Cold Oceans, Warm Oceans, and Lukewarm Oceans
+    * Generates in: Oceans, Cold Oceans, Warm Oceans, Lukewarm Oceans, and Marshes
     * Can only be placed on mud or sand
     * Is not fertilizable but has natural large and small variants
 
@@ -40,6 +44,38 @@ The plants of this mod are aquatic-related plants and can be consumed by all she
     * Have large and small variants that are naturally and randomly assigned
     * Can survive underwater indefinitely and on land only for extended periods of time
 
+### **Land Plants**
+
+The land plants of this mod are all plants designed for the Marsh where they generate, and they are **not** for nor bait for the shellfish as they are more land based. They all can only be placed on dirt blocks, sand blocks, clay, and mud. As well, they all are able to grow with bonemeal and have tall and short variants. They are as follows:
+
+* **Water Grass:**
+    * Has the same texture and basic properties as regular grass
+    * Can be placed **only** in one block deep water, no deeper and not on land
+    * Essentially just grass that can be placed in water
+
+* ![Wheatgrass](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/wheatgrass.png) **Wheatgrass:**
+    * A new variant of grass that is more yellow on top and green on bottom
+    * Drops wheat seeds occasionally, and rarely, the tall variant can drop wheat
+    * Can be placed both on land and up to 1 block deep in water
+
+* ![Cattail](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/cattail1.png) **Cattail:**
+    * One of the two Marsh flower-type plants
+    * The plant starts un-bloomed when placed, and with bonemeal a bloomed short version will be achieved
+        * With another bonemeal to the bloomed short version, the tall version will be achieved
+    * Can be placed both on land and in 1 block deep water
+    * Generates near water in the Marsh
+    * Can be crafted into brown dye
+    * Drop without shears, but to get the tall block shears must be used or else two short versions will drop
+
+* ![Pickerelweed](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/pickerelweed.png) **Pickerelweed:**
+    * The other of the two Marsh flower-type plants
+    * Just as with cattails, the plant starts un-bloomed when placed, and with bonemeal a bloomed short version will be achieved
+        * With another bonemeal to the bloomed short version, the tall version will be achieved
+    * Can be placed both on land and in 1 block deep water
+    * Generates near water in the Marsh
+    * Can be crafted into purple dye
+    * Drop without shears, but to get the tall block shears must be used or else two short versions will drop
+
 
 ## **Shellfish Traps**
 
@@ -49,7 +85,7 @@ This mod introduces a brand new fishing mechanic in order to fish for shellfish:
     * When the trap durability reaches 0, the trap breaks and is not usable until repaired
     * Each trap has dedicated repair items; right click on a trap with a repair item to repair it
 * Each trap is able to trap in select biomes for different shellfish
-    * For Vanilla Minecraft biomes, all shellfish traps can trap in: both rivers, all oceans, and both swamps
+    * For Vanilla Minecraft biomes and what this mod adds, all shellfish traps can trap in: both rivers, all oceans, both swamps, and the marsh
     * Each trap produces different treasures depending on its current biome
     * All traps produce the same shellfish at different frequencies, but these shellfish vary per biome
 * Inside of the trap:
@@ -99,8 +135,14 @@ The types of traps include the following (Note: all junk and treasure chances ar
     * Generate naturally on beaches
     * Are blocks representing the shells of sea snails, clams, oysters, and mussels
 
-* ![Clam Sand](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_sand1.png) ![Clam Clay](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_clay.png) **Sand / Clay Blocks:**
-    * These are sand and clay blocks that contain clams, oysters, or mussels
+* **Driftwood:**
+    * Generates in the water in marshes or on beaches as "beached driftwood"
+    * Can be crafted into 2 sticks
+    * Can be used as furnace fuel, but only last for 1 item (200 ticks)
+    * Can be burned
+
+* ![Clam Sand](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/clam_sand1.png) ![Oyster Clay](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/oyster_clay1.png) ![Mussel Mud](https://github.com/Womp6/womps-shellfish-mod/blob/fabric-1.20.1/src/main/resources/assets/shellfish/textures/block/mussel_mud1.png) **Sand / Clay / Mud Blocks:**
+    * These are sand, clay, and mud blocks that contain clams, oysters, or mussels
     * When broken, these blocks will produce regular drops, along with their inhabitant as an item
     * These blocks generate naturally in the biomes that their corresponding inhabitants can spawn in
 
