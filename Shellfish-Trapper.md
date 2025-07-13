@@ -1,7 +1,7 @@
 This mod adds a new villager type: the Shellfish Trapper. The villager is as follows:
 
 * Job block: any shellfish trap
-* Does not generate naturally in villages
+* Generates naturally in Trapper Huts in the Marsh
 * Trades:
     * Level 1: raw shellfish for emeralds, or emeralds for shellfish bait
     * Level 2: raw shellfish + emeralds for cooked shellfish
