@@ -13,4 +13,7 @@
         * [Spawn Eggs and Bucket Items](https://github.com/Womp6/womps-shellfish-mod/wiki/Items#spawn-eggs-and-bucket-items)
         * [Miscellaneous Items](https://github.com/Womp6/womps-shellfish-mod/wiki/Items#miscellaneous-items)
     * [Shellfish Trapper](https://github.com/Womp6/womps-shellfish-mod/wiki/Shellfish-Trapper)
+    * [The Marsh](https://github.com/Womp6/womps-shellfish-mod/wiki/The-Marsh)
+        * [The Biome](https://github.com/Womp6/womps-shellfish-mod/wiki/The-Marsh#the-biome)
+        * [The Trapper Hut](https://github.com/Womp6/womps-shellfish-mod/wiki/The-Marsh#the-trapper-hut)
     * [Util](https://github.com/Womp6/womps-shellfish-mod/wiki/Util)
