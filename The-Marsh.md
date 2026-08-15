@@ -8,7 +8,7 @@ As of 1.3, this mod adds a brand new biome: The Marsh! This is a very detailed b
 * Very dense with vegetation to simulate a real marsh
 * On land:
     * Grass made up of grass, wheatgrass, and bushes (1.21.5+)
-    * Other plants include patches of cattails, pickerelweed, firefly bushes (1.21.5+), and sugarcane
+    * Other plants include patches of cattails, pickerelweed, firefly bushes (1.21.9+), and sugarcane
         * Cattails, pickerelweed, and sugarcane are typically near water, but firefly bushes are both near water and in patches on land
     * The ground is mostly grass, though there are frequent patches of podzol and other dirts which can have mushrooms growing on them
     * The coast can generate other blocks to transition into the land, such as mud and sand
